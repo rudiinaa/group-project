@@ -1,0 +1,214 @@
+/* ===== RESET & FONT ===== */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+    background: #121212;
+    color: #EEEEEE;
+  }
+  
+  /* ===== HEADER ===== */
+  header {
+    background: #222831;
+    color: #EEEEEE;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em 2em;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+  }
+  
+  header h1 {
+    color: #ff4c29;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  
+  header ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5em;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header ul li a {
+    color: #EEEEEE;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+  }
+  
+  header ul li a:hover,
+  header ul li a.aktiv {
+    color: #ffd369;
+  }
+  
+  /* ===== SLIDES ===== */
+  .slide {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 6em 2em;
+    text-align: center;
+  }
+  
+  /* ===== SLIDE 1: KREU ===== */
+  #kreu {
+    background: linear-gradient(120deg, #000000, #1e1e1e, #ff4c29);
+    color: #EEEEEE;
+  }
+  
+  #kreu h2 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+  }
+  
+  #kreu p {
+    max-width: 600px;
+    font-size: 1.1em;
+    line-height: 1.6;
+  }
+  
+  #kreu .btn {
+    background: #ff4c29;
+    color: #fff;
+    padding: 0.8em 1.8em;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 1.5em;
+    transition: background 0.3s, transform 0.3s;
+  }
+  
+  #kreu .btn:hover {
+    background: #ffd369;
+    color: #000;
+    transform: scale(1.05);
+  }
+  
+  /* ===== SLIDE 2: FILMAT ===== */
+  #filmat {
+    background: #1b1b1b;
+  }
+  
+  #filmat h2 {
+    color: #ff4c29;
+    font-size: 2em;
+    margin-bottom: 1em;
+  }
+  
+  .konteiner-filma {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    flex-wrap: wrap;
+  }
+  
+  .film {
+    background: #222831;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 230px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .film img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+  }
+  
+  .film h3 {
+    padding: 0.8em;
+    margin: 0;
+    color: #ffd369;
+    background: #393e46;
+  }
+  
+  .film:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255, 76, 41, 0.3);
+  }
+  
+  /* ===== SLIDE 3: RRETH NESH ===== */
+  #rreth-nesh {
+    background: #222831;
+    color: #EEEEEE;
+    padding: 7em 3em;
+  }
+  
+  #rreth-nesh h2 {
+    color: #ff4c29;
+    margin-bottom: 1em;
+  }
+  
+  /* ===== SLIDE 4: KONTAKTI ===== */
+  #kontakti {
+    background: #1b1b1b;
+    color: #EEEEEE;
+  }
+  
+  #kontakti h2 {
+    color: #ff4c29;
+    margin-bottom: 1em;
+  }
+  
+  #kontakti form {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    width: 300px;
+  }
+  
+  #kontakti input,
+  #kontakti textarea {
+    padding: 0.7em;
+    border: 2px solid #393e46;
+    border-radius: 6px;
+    font-size: 1em;
+    background: #222831;
+    color: #EEEEEE;
+  }
+  
+  #kontakti input:focus,
+  #kontakti textarea:focus {
+    border-color: #ff4c29;
+    outline: none;
+  }
+  
+  #kontakti button {
+    background: #ff4c29;
+    border: none;
+    padding: 0.8em;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    transition: background 0.3s, transform 0.2s;
+  }
+  
+  #kontakti button:hover {
+    background: #ffd369;
+    color: #000;
+    transform: scale(1.05);
+  }
+  
+  /* ===== FOOTER ===== */
+  footer {
+    background: #000;
+    color: #999;
+    text-align: center;
+    padding: 1.2em;
+    font-size: 0.9em;
+  }
+  
+  
+  
